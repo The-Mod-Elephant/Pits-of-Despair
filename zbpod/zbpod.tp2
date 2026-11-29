@@ -111,6 +111,11 @@ COMPILE EVALUATE_BUFFER ~%MOD_FOLDER%/dlg/ohbbello.d~
 // Nephetel
 INCLUDE ~%MOD_FOLDER%/nephetel/neph.tpa~
 
+/* Celeste */
+EXTEND_BOTTOM ~baldur.bcs~ ~%MOD_FOLDER%/items/celeste/baldur.baf~
+USING ~%MOD_FOLDER%/items/celeste/WeaponStrings.tra~
+COPY ~%MOD_FOLDER%/wav/celeste~ ~override~
+
 // Crossmod
 COMPILE EVALUATE_BUFFER ~%MOD_FOLDER%/crossmod/~
   USING ~%MOD_FOLDER%/lang/%LANGUAGE%/crossmod.tra~

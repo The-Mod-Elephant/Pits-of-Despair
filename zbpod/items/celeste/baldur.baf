@@ -1,0 +1,101 @@
+IF
+    Delay(20)
+	!CombatCounter(0)
+	OR(6)
+		HasItemEquipedReal("ZBCELEST",Player1)
+		HasItemEquipedReal("ZBCELEST",Player2)
+		HasItemEquipedReal("ZBCELEST",Player3)
+		HasItemEquipedReal("ZBCELEST",Player4)
+		HasItemEquipedReal("ZBCELEST",Player5)
+		HasItemEquipedReal("ZBCELEST",Player6)
+THEN
+	RESPONSE #10
+		DisplayStringHeadOwner("ZBCELEST",@1000)
+	RESPONSE #10
+		DisplayStringHeadOwner("ZBCELEST",@1001)
+	RESPONSE #10
+		DisplayStringHeadOwner("ZBCELEST",@1002)
+	RESPONSE #10
+		DisplayStringHeadOwner("ZBCELEST",@1003)
+	RESPONSE #10
+		DisplayStringHeadOwner("ZBCELEST",@1004)
+	RESPONSE #10
+		DisplayStringHeadOwner("ZBCELEST",@1005)
+	RESPONSE #10
+		DisplayStringHeadOwner("ZBCELEST",@1006)
+	RESPONSE #10
+		DisplayStringHeadOwner("ZBCELEST",@1007)
+	RESPONSE #10
+		DisplayStringHeadOwner("ZBCELEST",@1008)
+	RESPONSE #10
+		DisplayStringHeadOwner("ZBCELEST",@1009)
+	RESPONSE #10
+		DisplayStringHeadOwner("ZBCELEST",@1010)		
+	RESPONSE #10
+		DisplayStringHeadOwner("ZBCELEST",@1011)
+	RESPONSE #10
+		DisplayStringHeadOwner("ZBCELEST",@1012)
+	RESPONSE #10
+		DisplayStringHeadOwner("ZBCELEST",@1013)
+	RESPONSE #10
+		DisplayStringHeadOwner("ZBCELEST",@1014)
+	RESPONSE #10
+		DisplayStringHeadOwner("ZBCELEST",@1015)
+	RESPONSE #10
+		DisplayStringHeadOwner("ZBCELEST",@1016)
+	RESPONSE #10
+		DisplayStringHeadOwner("ZBCELEST",@1017)
+	RESPONSE #10
+		DisplayStringHeadOwner("ZBCELEST",@1018)
+END
+
+IF
+	Delay(120)
+	CombatCounter(0)
+	OR(6)
+		HasItemEquipedReal("ZBCELEST",Player1)
+		HasItemEquipedReal("ZBCELEST",Player2)
+		HasItemEquipedReal("ZBCELEST",Player3)
+		HasItemEquipedReal("ZBCELEST",Player4)
+		HasItemEquipedReal("ZBCELEST",Player5)
+		HasItemEquipedReal("ZBCELEST",Player6)
+THEN	
+	RESPONSE #10
+		DisplayStringHeadOwner("ZBCELEST",@1019)
+	RESPONSE #10
+		DisplayStringHeadOwner("ZBCELEST",@1020)
+	RESPONSE #10
+		DisplayStringHeadOwner("ZBCELEST",@1021)
+	RESPONSE #10
+		DisplayStringHeadOwner("ZBCELEST",@1022)
+	RESPONSE #10
+		DisplayStringHeadOwner("ZBCELEST",@1023)
+	RESPONSE #10
+		DisplayStringHeadOwner("ZBCELEST",@1024)
+	RESPONSE #10
+		DisplayStringHeadOwner("ZBCELEST",@1025)
+	RESPONSE #10
+		DisplayStringHeadOwner("ZBCELEST",@1026)
+	RESPONSE #10
+		DisplayStringHeadOwner("ZBCELEST",@1027)
+	RESPONSE #10
+		DisplayStringHeadOwner("ZBCELEST",@1028)
+	RESPONSE #10
+		DisplayStringHeadOwner("ZBCELEST",@1029)
+	RESPONSE #10
+		DisplayStringHeadOwner("ZBCELEST",@1030)
+	RESPONSE #10
+		DisplayStringHeadOwner("ZBCELEST",@1031)
+	RESPONSE #10
+		DisplayStringHeadOwner("ZBCELEST",@1032)
+	RESPONSE #10
+		DisplayStringHeadOwner("ZBCELEST",@1033)
+	RESPONSE #10
+		DisplayStringHeadOwner("ZBCELEST",@1034)
+	RESPONSE #10
+		DisplayStringHeadOwner("ZBCELEST",@1035)
+	RESPONSE #10
+		DisplayStringHeadOwner("ZBCELEST",@1036)
+	RESPONSE #10
+		DisplayStringHeadOwner("ZBCELEST",@1037)
+END
